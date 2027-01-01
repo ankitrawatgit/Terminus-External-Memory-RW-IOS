@@ -1,4 +1,4 @@
-# TerminusExternalMemoryRWIOS
+# Terminus External Memory Read/Write IOS
 
 An external, zero-injection iOS external process memory inspector and high-speed R/W base project built on top of **Terminus** kernel R/W primitives (`iOS 27.0 – 27.2.1`, `arm64e`).
 
